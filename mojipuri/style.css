@@ -59,6 +59,8 @@ h1 > span, h2 > span, .price-free > span { display: inline-block; }
 .topbar nav, .footer nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .topbar nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
 .topbar nav a:hover { text-decoration: underline; }
+.brand, .topbar nav a { white-space: nowrap; }
+@media (max-width: 420px) { .brand { font-size: 1rem; gap: 8px; } .topbar nav { gap: 4px 14px; flex-wrap: nowrap; } .topbar nav a { font-size: .85rem; } .topbar nav .wide-only { display: none; } }
 
 /* いちばん上 */
 .hero {
@@ -175,6 +177,7 @@ details p, details ol { margin: 8px 0 0; }
 .footer { padding-block: 32px 48px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
 .footer nav a { color: var(--muted); }
 .footer p { margin: 12px 0 0; }
+.footer nav + nav { margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); }
 
 /* スマホの幅 */
 @media (max-width: 860px) {
