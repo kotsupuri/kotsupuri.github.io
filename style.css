@@ -266,7 +266,7 @@ details p, details ol { margin: 8px 0 0; }
 .maker { display: flex; gap: 24px; align-items: flex-start; }
 .maker-face { flex: none; width: 96px; height: 96px; border-radius: 50%; background: var(--hub-card); border: 1px solid var(--hub-line); display: grid; place-items: center; overflow: hidden; }
 .maker-face svg { width: 52%; fill: none; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
-img.maker-face { object-fit: cover; }
+img.maker-face { object-fit: cover; background: #fff; }
 .maker .link-row { margin-top: 14px; }
 .hub #contact .link-row { margin-bottom: 18px; }
 
