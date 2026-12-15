@@ -8,7 +8,8 @@
 <link rel="canonical" href="https://kotsupuri.github.io/">
 <link rel="icon" href="images/icon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="images/icon-180.png">
-<meta name="theme-color" content="#5DA9EE">
+<meta name="theme-color" content="#FBF7EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17191D" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="こつこつ工房">
 <meta property="og:title" content="こつこつ工房｜紙と鉛筆で学ぶ、家庭学習のアプリ">
@@ -30,7 +31,7 @@
 }
 </script>
 </head>
-<body>
+<body class="hub">
 <header class="topbar">
   <div class="wrap bar">
     <a class="brand" href="./">こつこつ工房</a>
@@ -41,12 +42,12 @@
 <div class="hub-hero">
   <div class="wrap">
     <div class="hub-icons">
-      <a href="#apps" class="hi"><img src="images/icon-180.png" alt="こつプリ" width="180" height="180"></a>
-      <a href="#apps" class="hi"><img src="mojipuri/images/icon-180.png" alt="もじプリ" width="180" height="180"></a>
-      <a href="#apps" class="hi"><img src="marugoto-chikyu/images/icon-180.png" alt="まるごと地球たんけん" width="180" height="180"></a>
-      <a href="#apps" class="hi"><img src="images/apps/familywake-180.png" alt="Family Wake" width="180" height="180"></a>
+      <a href="#app-kotsupuri" class="hi"><img src="images/icon-180.png" alt="こつプリ" width="180" height="180"></a>
+      <a href="#app-mojipuri" class="hi"><img src="mojipuri/images/icon-180.png" alt="もじプリ" width="180" height="180"></a>
+      <a href="#app-chikyu" class="hi"><img src="marugoto-chikyu/images/icon-180.png" alt="まるごと地球たんけん" width="180" height="180"></a>
+      <a href="#app-familywake" class="hi"><img src="images/apps/familywake-180.png" alt="Family Wake" width="180" height="180"></a>
     </div>
-    <h1><span>小さな一歩を、</span><span>毎日こつこつ。</span></h1>
+    <h1><span>小さな一歩を、</span><span>毎日<em class="pen-mark">こつこつ</em>。</span></h1>
     <p class="lead"><span>計算プリント、字の練習、</span><span>地球儀、朝の目覚まし。</span><span>子どものために作ったアプリを</span><span>公開しています。</span></p>
     <ul class="hub-points"><li>広告なし</li><li>アカウント登録なし</li><li>記録を外に送らない</li></ul>
   </div>
@@ -58,41 +59,63 @@
       <p class="eyebrow">アプリ</p>
       <h2><span>いま出している</span><span>アプリ</span></h2>
       <ul class="apps">
-        <li class="app-card">
-          <div class="app-head">
-            <img src="images/icon-180.png" alt="" width="64" height="64">
-            <div><h3>こつプリ</h3><p class="tags"><span>計算</span><span>小1〜小6</span></p></div>
+        <li class="app-card" id="app-kotsupuri">
+          <!-- 画像：アプリ画面か、印刷したプリントの写真。横長（16:10くらい）が収まりやすい -->
+          <figure class="app-media"><img src="images/screen-solve.jpg" alt="こつプリで印刷した計算プリント" loading="lazy" width="540" height="764"></figure>
+          <div class="app-body">
+            <div class="app-head">
+              <img src="images/icon-180.png" alt="" width="64" height="64">
+              <div><h3>こつプリ</h3><p class="tags"><span>計算</span><span>小1〜小6</span></p></div>
+            </div>
+            <p>例題つきの計算プリントを印刷して、子どもがひとりで解き、スマホで撮って丸つけ。</p>
+            <p class="app-price">はじめの5回分は無料、そのあと980円の買い切り</p>
+            <p class="app-links"><a class="btn" href="kotsupuri/">くわしく</a><a class="btn store" href="https://apps.apple.com/jp/app/id6830672966">App Store で見る</a></p>
           </div>
-          <p>例題つきの計算プリントを印刷して、子どもがひとりで解き、スマホで撮って丸つけ。</p>
-          <p class="app-price">はじめの5回分は無料、そのあと980円の買い切り</p>
-          <p class="app-links"><a href="kotsupuri/">くわしく</a><a href="https://apps.apple.com/jp/app/id6830672966">App Store で見る</a></p>
         </li>
-        <li class="app-card">
-          <div class="app-head">
-            <img src="mojipuri/images/icon-180.png" alt="" width="64" height="64">
-            <div><h3>もじプリ</h3><p class="tags"><span>文字</span><span>小1〜小6</span></p></div>
+        <li class="app-card" id="app-mojipuri">
+          <!-- 画像を入れるときは、下の figure を
+               <figure class="app-media"><img src="mojipuri/images/screen.jpg" alt="（何が写っているか）" loading="lazy" width="横" height="縦"></figure>
+               に置きかえる -->
+          <figure class="app-media placeholder" aria-hidden="true"><img src="mojipuri/images/icon-180.png" alt="" width="180" height="180"></figure>
+          <div class="app-body">
+            <div class="app-head">
+              <img src="mojipuri/images/icon-180.png" alt="" width="64" height="64">
+              <div><h3>もじプリ</h3><p class="tags"><span>文字</span><span>小1〜小6</span></p></div>
+            </div>
+            <p>ひらがな・カタカナと漢字1,026字の、書き順つきの練習プリントとテスト。</p>
+            <p class="app-price">5回まで無料、そのあと480円の買い切り</p>
+            <p class="app-links"><a class="btn" href="mojipuri/">くわしく</a><a class="btn store" href="https://apps.apple.com/jp/app/id6832797609">App Store で見る</a></p>
           </div>
-          <p>ひらがな・カタカナと漢字1,026字の、書き順つきの練習プリントとテスト。</p>
-          <p class="app-price">5回まで無料、そのあと480円の買い切り</p>
-          <p class="app-links"><a href="mojipuri/">くわしく</a><a href="https://apps.apple.com/jp/app/id6832797609">App Store で見る</a></p>
         </li>
-        <li class="app-card">
-          <div class="app-head">
-            <img src="marugoto-chikyu/images/icon-180.png" alt="" width="64" height="64">
-            <div><h3>まるごと地球たんけん</h3><p class="tags"><span>地図・社会</span></p></div>
+        <li class="app-card" id="app-chikyu">
+          <!-- 画像を入れるときは、下の figure を
+               <figure class="app-media"><img src="marugoto-chikyu/images/screen.jpg" alt="（何が写っているか）" loading="lazy" width="横" height="縦"></figure>
+               に置きかえる -->
+          <figure class="app-media placeholder" aria-hidden="true"><img src="marugoto-chikyu/images/icon-180.png" alt="" width="180" height="180"></figure>
+          <div class="app-body">
+            <div class="app-head">
+              <img src="marugoto-chikyu/images/icon-180.png" alt="" width="64" height="64">
+              <div><h3>まるごと地球たんけん</h3><p class="tags"><span>地図・社会</span></p></div>
+            </div>
+            <p>3Dの地球儀を回して、世界と日本の場所をさがし、図鑑に集める。</p>
+            <p class="app-price">一部は無料、すべてひらくパスポートは980円の買い切り</p>
+            <p class="app-links"><a class="btn" href="marugoto-chikyu/">くわしく</a><a class="btn store" href="https://apps.apple.com/jp/app/id6844042517">App Store で見る</a></p>
           </div>
-          <p>3Dの地球儀を回して、世界と日本の場所をさがし、図鑑に集める。</p>
-          <p class="app-price">一部は無料、すべてひらくパスポートは980円の買い切り</p>
-          <p class="app-links"><a href="marugoto-chikyu/">くわしく</a><a href="https://apps.apple.com/jp/app/id6844042517">App Store で見る</a></p>
         </li>
-        <li class="app-card">
-          <div class="app-head">
-            <img src="images/apps/familywake-180.png" alt="" width="64" height="64">
-            <div><h3>Family Wake</h3><p class="tags"><span>家族の朝</span></p></div>
+        <li class="app-card" id="app-familywake">
+          <!-- 画像を入れるときは、下の figure を
+               <figure class="app-media"><img src="images/apps/familywake-screen.jpg" alt="（何が写っているか）" loading="lazy" width="横" height="縦"></figure>
+               に置きかえる -->
+          <figure class="app-media placeholder" aria-hidden="true"><img src="images/apps/familywake-180.png" alt="" width="180" height="180"></figure>
+          <div class="app-body">
+            <div class="app-head">
+              <img src="images/apps/familywake-180.png" alt="" width="64" height="64">
+              <div><h3>Family Wake</h3><p class="tags"><span>家族の朝</span></p></div>
+            </div>
+            <p>家族で共有できる目覚まし。子どもが起きたかどうかを、保護者が確かめられる。</p>
+            <p class="app-price">2人まで無料</p>
+            <p class="app-links"><a class="btn" href="https://kei333naka.github.io/family-wake-site/">くわしく（別のサイト）</a><a class="btn store" href="https://apps.apple.com/jp/app/id6840003418">App Store で見る</a></p>
           </div>
-          <p>家族で共有できる目覚まし。子どもが起きたかどうかを、保護者が確かめられる。</p>
-          <p class="app-price">2人まで無料</p>
-          <p class="app-links"><a href="https://kei333naka.github.io/family-wake-site/">くわしく（別のサイト）</a><a href="https://apps.apple.com/jp/app/id6840003418">App Store で見る</a></p>
         </li>
       </ul>
     </div>
@@ -103,9 +126,18 @@
       <p class="eyebrow">どのアプリにも共通の約束</p>
       <h2><span>子どもに使わせても、</span><span>安心なように。</span></h2>
       <div class="promises">
-        <div class="promise"><h3>広告なし</h3><p>広告も、利用状況の分析も入っていません。</p></div>
-        <div class="promise"><h3>アカウント登録なし</h3><p>メールアドレスやパスワードの登録はいりません。</p></div>
-        <div class="promise"><h3>記録を開発者に送らない</h3><p>記録は、端末の中か、ご自分の iCloud にだけ保存します。開発者のサーバーには送りません。</p></div>
+        <div class="promise">
+          <svg class="promise-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M12 36 36 12"/><path d="M17 20h14M17 28h9"/></svg>
+          <h3>広告なし</h3><p>広告も、利用状況の分析も入っていません。</p>
+        </div>
+        <div class="promise">
+          <svg class="promise-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="17" r="7"/><path d="M10 39c1.5-8 7-12 14-12s12.5 4 14 12"/></svg>
+          <h3>アカウント登録なし</h3><p>メールアドレスやパスワードの登録はいりません。</p>
+        </div>
+        <div class="promise">
+          <svg class="promise-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="22" width="22" height="17" rx="3"/><path d="M17 22v-5a7 7 0 0 1 14 0v5"/><path d="M24 29v4"/></svg>
+          <h3>記録を開発者に送らない</h3><p>記録は、端末の中か、ご自分の iCloud にだけ保存します。開発者のサーバーには送りません。</p>
+        </div>
       </div>
     </div>
   </section>
@@ -124,10 +156,18 @@
 
   <section id="about">
     <div class="wrap">
-      <p class="eyebrow">作っている人</p>
-      <h2>こつこつ</h2>
-      <p>小学生の父です。わが子の家庭学習のために、ひとりでアプリを作っています。作っているときのことは note に書いています。</p>
-      <p class="link-row"><a href="https://note.com/kotsukotsu_toh3">note</a><a href="https://x.com/kotsukotsu_toh3">X</a><a href="https://www.threads.com/@kotsu_kotsu103">Threads</a></p>
+      <div class="maker">
+        <!-- 似顔絵やキャラの絵ができたら、下の div を <img class="maker-face" src="images/maker.png" alt="" width="160" height="160"> に置きかえる -->
+        <div class="maker-face" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M18 46 40 14l8 6-22 32-9 3z"/><path d="M36 20l8 6"/></svg>
+        </div>
+        <div>
+          <p class="eyebrow">作っている人</p>
+          <h2>こつこつ</h2>
+          <p>小学生の父です。わが子の家庭学習のために、ひとりでアプリを作っています。作っているときのことは note に書いています。</p>
+          <p class="link-row"><a class="btn" href="https://note.com/kotsukotsu_toh3">note</a><a class="btn" href="https://x.com/kotsukotsu_toh3">X</a><a class="btn" href="https://www.threads.com/@kotsu_kotsu103">Threads</a></p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -136,19 +176,22 @@
       <p class="eyebrow">お問い合わせ</p>
       <h2>お問い合わせ</h2>
       <p>よくある質問は、各アプリのサポートのページにあります。</p>
-      <p class="link-row"><a href="support.html">こつプリ</a><a href="mojipuri/support.html">もじプリ</a><a href="marugoto-chikyu/support.html">まるごと地球たんけん</a><a href="https://kei333naka.github.io/family-wake-site/support.html">Family Wake</a></p>
+      <p class="link-row"><a class="btn" href="support.html">こつプリ</a><a class="btn" href="mojipuri/support.html">もじプリ</a><a class="btn" href="marugoto-chikyu/support.html">まるごと地球たんけん</a><a class="btn" href="https://kei333naka.github.io/family-wake-site/support.html">Family Wake</a></p>
       <p>メール：<a href="mailto:kotsupuri@gmail.com">kotsupuri@gmail.com</a></p>
     </div>
   </section>
 </main>
 
 <footer class="footer"><div class="wrap">
-  <nav aria-label="利用規約とプライバシーポリシー">
-    <a href="terms.html">こつプリ 利用規約</a><a href="privacy.html">こつプリ プライバシーポリシー</a>
-    <a href="mojipuri/terms.html">もじプリ 利用規約</a><a href="mojipuri/privacy.html">もじプリ プライバシーポリシー</a>
-    <a href="marugoto-chikyu/terms.html">まるごと地球たんけん 利用規約</a><a href="marugoto-chikyu/privacy.html">まるごと地球たんけん プライバシーポリシー</a>
-    <a href="https://kei333naka.github.io/family-wake-site/privacy.html">Family Wake プライバシーポリシー</a>
-  </nav>
+  <details class="legal">
+    <summary>利用規約・プライバシーポリシー</summary>
+    <nav aria-label="利用規約とプライバシーポリシー">
+      <a href="terms.html">こつプリ 利用規約</a><a href="privacy.html">こつプリ プライバシーポリシー</a>
+      <a href="mojipuri/terms.html">もじプリ 利用規約</a><a href="mojipuri/privacy.html">もじプリ プライバシーポリシー</a>
+      <a href="marugoto-chikyu/terms.html">まるごと地球たんけん 利用規約</a><a href="marugoto-chikyu/privacy.html">まるごと地球たんけん プライバシーポリシー</a>
+      <a href="https://kei333naka.github.io/family-wake-site/privacy.html">Family Wake プライバシーポリシー</a>
+    </nav>
+  </details>
   <p>© 2026 こつこつ工房</p>
 </div></footer>
 </body>
