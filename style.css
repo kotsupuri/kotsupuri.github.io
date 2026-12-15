@@ -281,6 +281,24 @@ img.maker-face { object-fit: cover; }
 .hub .legal nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; margin-top: 10px; }
 .hub .legal nav a { color: var(--hub-muted); }
 
+/* スマホ：最初の画面でアプリが見えるように、上のタイトル部分を低くする */
+@media (max-width: 760px) {
+  .hub .topbar .bar { padding-block: 8px; }
+  .hub-hero { padding-block: 18px 22px; }
+  .hub-icons { gap: 10px; margin-bottom: 14px; }
+  .hub-icons .hi { width: 54px; padding: 4px; }
+  .hub-hero h1 { font-size: clamp(1.45rem, 6.6vw, 1.8rem); line-height: 1.3; margin-bottom: 6px; }
+  .hub-hero .lead { font-size: .9rem; line-height: 1.6; margin-bottom: 12px; }
+  .hub-hero .lead .lead-extra { display: none; }
+  .hub-points { gap: 6px; }
+  .hub-points li { font-size: .72rem; padding: 1px 9px 1px 8px; }
+  .hub #apps { padding-top: 26px; }
+  .hub #apps h2 { margin-bottom: 10px; }
+  .app-media { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 420px) {
+  .hub-points { display: none; } /* 同じことは下の「約束」にある */
+}
 @media (max-width: 760px) {
   .apps { grid-template-columns: 1fr; }
   .maker { flex-direction: column; gap: 14px; }
