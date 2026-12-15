@@ -41,80 +41,61 @@
 
 <div class="hub-hero">
   <div class="wrap">
-    <div class="hub-icons">
-      <a href="#app-kotsupuri" class="hi"><img src="images/icon-180.png" alt="こつプリ" width="180" height="180"></a>
-      <a href="#app-mojipuri" class="hi"><img src="mojipuri/images/icon-180.png" alt="もじプリ" width="180" height="180"></a>
-      <a href="#app-chikyu" class="hi"><img src="marugoto-chikyu/images/icon-180.png" alt="まるごと地球たんけん" width="180" height="180"></a>
-      <a href="#app-familywake" class="hi"><img src="images/apps/familywake-180.png" alt="Family Wake" width="180" height="180"></a>
-    </div>
     <h1><span>小さな一歩を、</span><span>毎日<em class="pen-mark">こつこつ</em>。</span></h1>
-    <p class="lead"><span class="lead-extra">計算プリント、字の練習、</span><span class="lead-extra">地球儀、朝の目覚まし。</span><span>子どものために作ったアプリを</span><span>公開しています。</span></p>
+    <p class="lead"><span>子どものために作ったアプリを</span><span>公開しています。</span></p>
     <ul class="hub-points"><li>広告なし</li><li>アカウント登録なし</li><li>記録を外に送らない</li></ul>
   </div>
 </div>
 
 <main>
-  <section id="apps">
+  <section id="apps" aria-labelledby="apps-title">
     <div class="wrap">
-      <p class="eyebrow">アプリ</p>
-      <h2><span>いま出している</span><span>アプリ</span></h2>
+      <h2 id="apps-title" class="sr-only">アプリ</h2>
       <ul class="apps">
         <li class="app-card" id="app-kotsupuri">
-          <!-- 画像：アプリ画面か、印刷したプリントの写真。横長（16:10くらい）が収まりやすい -->
-          <figure class="app-media"><img src="images/screen-solve.jpg" alt="こつプリで印刷した計算プリント" loading="lazy" width="540" height="764"></figure>
+          <a class="app-shot" href="kotsupuri/"><img src="images/apps/kotsupuri-shot.jpg" alt="こつプリの画面。例題つきで、ひとりで解ける計算プリント" loading="lazy" width="600" height="1304"></a>
           <div class="app-body">
             <div class="app-head">
-              <img src="images/icon-180.png" alt="" width="64" height="64">
-              <div><h3>こつプリ</h3><p class="tags"><span>計算</span><span>小1〜小6</span></p></div>
+              <img src="images/icon-180.png" alt="" width="44" height="44">
+              <div><h3><a href="kotsupuri/">こつプリ</a></h3><p class="app-line">計算プリントを印刷して、撮って丸つけ</p></div>
             </div>
-            <p>例題つきの計算プリントを印刷して、子どもがひとりで解き、スマホで撮って丸つけ。</p>
-            <p class="app-price">はじめの5回分は無料、そのあと980円の買い切り</p>
-            <p class="app-links"><a class="btn" href="kotsupuri/">くわしく</a><a class="btn store" href="https://apps.apple.com/jp/app/id6830672966">App Store で見る</a></p>
+            <p class="app-links"><a class="btn store" href="https://apps.apple.com/jp/app/id6830672966">App Store</a><a class="btn" href="kotsupuri/">くわしく</a></p>
           </div>
         </li>
         <li class="app-card" id="app-mojipuri">
-          <!-- 画像を入れるときは、下の figure を
-               <figure class="app-media"><img src="mojipuri/images/screen.jpg" alt="（何が写っているか）" loading="lazy" width="横" height="縦"></figure>
-               に置きかえる -->
-          <figure class="app-media placeholder" aria-hidden="true"><img src="mojipuri/images/icon-180.png" alt="" width="180" height="180"></figure>
+          <a class="app-shot" href="mojipuri/"><img src="images/apps/mojipuri-shot.jpg" alt="もじプリの画面。書き順つきの練習プリント" loading="lazy" width="600" height="1304"></a>
           <div class="app-body">
             <div class="app-head">
-              <img src="mojipuri/images/icon-180.png" alt="" width="64" height="64">
-              <div><h3>もじプリ</h3><p class="tags"><span>文字</span><span>小1〜小6</span></p></div>
+              <img src="mojipuri/images/icon-180.png" alt="" width="44" height="44">
+              <div><h3><a href="mojipuri/">もじプリ</a></h3><p class="app-line">書き順つきの、字の練習プリント</p></div>
             </div>
-            <p>ひらがな・カタカナと漢字1,026字の、書き順つきの練習プリントとテスト。</p>
-            <p class="app-price">5回まで無料、そのあと480円の買い切り</p>
-            <p class="app-links"><a class="btn" href="mojipuri/">くわしく</a><a class="btn store" href="https://apps.apple.com/jp/app/id6832797609">App Store で見る</a></p>
+            <p class="app-links"><a class="btn store" href="https://apps.apple.com/jp/app/id6832797609">App Store</a><a class="btn" href="mojipuri/">くわしく</a></p>
           </div>
         </li>
         <li class="app-card" id="app-chikyu">
-          <!-- 画像を入れるときは、下の figure を
-               <figure class="app-media"><img src="marugoto-chikyu/images/screen.jpg" alt="（何が写っているか）" loading="lazy" width="横" height="縦"></figure>
-               に置きかえる -->
-          <figure class="app-media placeholder" aria-hidden="true"><img src="marugoto-chikyu/images/icon-180.png" alt="" width="180" height="180"></figure>
+          <!-- 画面の画像ができたら、下の a の中を
+               <img src="images/apps/chikyu-shot.jpg" alt="（何が写っているか）" loading="lazy" width="600" height="1304">
+               にして、a の class から placeholder を消す（縦長のApp Storeスクショをそのまま縮めたものでOK） -->
+          <a class="app-shot placeholder" href="marugoto-chikyu/"><img src="marugoto-chikyu/images/icon-180.png" alt="まるごと地球たんけん" width="180" height="180"></a>
           <div class="app-body">
             <div class="app-head">
-              <img src="marugoto-chikyu/images/icon-180.png" alt="" width="64" height="64">
-              <div><h3>まるごと地球たんけん</h3><p class="tags"><span>地図・社会</span></p></div>
+              <img src="marugoto-chikyu/images/icon-180.png" alt="" width="44" height="44">
+              <div><h3><a href="marugoto-chikyu/">まるごと地球たんけん</a></h3><p class="app-line">3Dの地球儀で、世界をたんけん</p></div>
             </div>
-            <p>3Dの地球儀を回して、世界と日本の場所をさがし、図鑑に集める。</p>
-            <p class="app-price">一部は無料、すべてひらくパスポートは980円の買い切り</p>
-            <p class="app-links"><a class="btn" href="marugoto-chikyu/">くわしく</a><a class="btn store" href="https://apps.apple.com/jp/app/id6844042517">App Store で見る</a></p>
+            <p class="app-links"><a class="btn store" href="https://apps.apple.com/jp/app/id6844042517">App Store</a><a class="btn" href="marugoto-chikyu/">くわしく</a></p>
           </div>
         </li>
         <li class="app-card" id="app-familywake">
-          <!-- 画像を入れるときは、下の figure を
-               <figure class="app-media"><img src="images/apps/familywake-screen.jpg" alt="（何が写っているか）" loading="lazy" width="横" height="縦"></figure>
-               に置きかえる -->
-          <figure class="app-media placeholder" aria-hidden="true"><img src="images/apps/familywake-180.png" alt="" width="180" height="180"></figure>
+          <!-- 画面の画像ができたら、下の a の中を
+               <img src="images/apps/familywake-shot.jpg" alt="（何が写っているか）" loading="lazy" width="600" height="1304">
+               にして、a の class から placeholder を消す -->
+          <a class="app-shot placeholder" href="https://kei333naka.github.io/family-wake-site/"><img src="images/apps/familywake-180.png" alt="Family Wake" width="180" height="180"></a>
           <div class="app-body">
             <div class="app-head">
-              <img src="images/apps/familywake-180.png" alt="" width="64" height="64">
-              <div><h3>Family Wake</h3><p class="tags"><span>家族の朝</span></p></div>
+              <img src="images/apps/familywake-180.png" alt="" width="44" height="44">
+              <div><h3><a href="https://kei333naka.github.io/family-wake-site/">Family Wake</a></h3><p class="app-line">家族で見守る、朝の目覚まし</p></div>
             </div>
-            <p>家族で共有できる目覚まし。子どもが起きたかどうかを、保護者が確かめられる。</p>
-            <p class="app-price">2人まで無料</p>
-            <p class="app-links"><a class="btn" href="https://kei333naka.github.io/family-wake-site/">くわしく（別のサイト）</a><a class="btn store" href="https://apps.apple.com/jp/app/id6840003418">App Store で見る</a></p>
+            <p class="app-links"><a class="btn store" href="https://apps.apple.com/jp/app/id6840003418">App Store</a><a class="btn" href="https://kei333naka.github.io/family-wake-site/">くわしく</a></p>
           </div>
         </li>
       </ul>
@@ -173,7 +154,6 @@
 
   <section class="alt" id="contact">
     <div class="wrap">
-      <p class="eyebrow">お問い合わせ</p>
       <h2>お問い合わせ</h2>
       <p>よくある質問は、各アプリのサポートのページにあります。</p>
       <p class="link-row"><a class="btn" href="support.html">こつプリ</a><a class="btn" href="mojipuri/support.html">もじプリ</a><a class="btn" href="marugoto-chikyu/support.html">まるごと地球たんけん</a><a class="btn" href="https://kei333naka.github.io/family-wake-site/support.html">Family Wake</a></p>
