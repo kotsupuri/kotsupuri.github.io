@@ -240,6 +240,7 @@ details p, details ol { margin: 8px 0 0; }
 .app-tile h3 { font-size: 1.05rem; line-height: 1.35; margin: 0; }
 .app-tile p { margin: 0; }
 .app-line { color: var(--hub-muted); font-size: .85rem; line-height: 1.55; }
+.app-line > span { display: inline-block; } /* 「、」のところで折り返す */
 .tile-more { margin-top: auto; padding-top: 6px; color: var(--hub-accent); font-weight: 700; font-size: .85rem; }
 .tile-more::after { content: " ›"; }
 
