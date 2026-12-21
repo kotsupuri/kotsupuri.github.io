@@ -51,46 +51,35 @@
   <section id="apps" aria-labelledby="apps-title">
     <div class="wrap">
       <h2 id="apps-title" class="sr-only">アプリ</h2>
+      <!-- アプリが増えたら <li class="app-tile"> を1つ足すだけ。スマホは2列、広い画面は4列で、下に並んでいく -->
       <ul class="apps">
-        <li class="app-card" id="app-kotsupuri">
-          <a class="app-shot" href="kotsupuri/"><img src="images/apps/kotsupuri-shot.jpg" alt="こつプリの画面。例題つきで、ひとりで解ける計算プリント" loading="lazy" width="600" height="1304"></a>
-          <div class="app-body">
-            <div class="app-head">
-              <img src="images/icon-180.png" alt="" width="44" height="44">
-              <div><h3><a href="kotsupuri/">こつプリ</a></h3><p class="app-line">計算プリントを印刷して、撮って丸つけ</p></div>
-            </div>
-            <p class="app-links"><a class="store-badge" href="https://apps.apple.com/jp/app/id6830672966?pt=129739594&amp;ct=site-top-kotsupuri&amp;mt=8"><img src="images/appstore-badge-ja.svg" alt="App Storeからダウンロード" height="44"></a><a class="btn" href="kotsupuri/">くわしく</a></p>
-          </div>
+        <li class="app-tile" id="app-kotsupuri">
+          <img src="images/icon-180.png" alt="" width="64" height="64">
+          <h3><a class="tile-link" href="kotsupuri/">こつプリ</a></h3>
+          <p class="app-line"><span>計算プリントを印刷して、</span><span>撮って丸つけ</span></p>
+          <span class="tile-more" aria-hidden="true">くわしく</span>
+          <a class="tile-store" href="https://apps.apple.com/jp/app/id6830672966?pt=129739594&amp;ct=site-top-kotsupuri&amp;mt=8">App Storeで見る</a>
         </li>
-        <li class="app-card" id="app-mojipuri">
-          <a class="app-shot" href="mojipuri/"><img src="images/apps/mojipuri-shot.jpg" alt="もじプリの画面。書き順つきの練習プリント" loading="lazy" width="600" height="1304"></a>
-          <div class="app-body">
-            <div class="app-head">
-              <img src="mojipuri/images/icon-180.png" alt="" width="44" height="44">
-              <div><h3><a href="mojipuri/">もじプリ</a></h3><p class="app-line">書き順つきの、字の練習プリント</p></div>
-            </div>
-            <p class="app-links"><a class="store-badge" href="https://apps.apple.com/jp/app/id6832797609?pt=129739594&amp;ct=site-top-mojipuri&amp;mt=8"><img src="images/appstore-badge-ja.svg" alt="App Storeからダウンロード" height="44"></a><a class="btn" href="mojipuri/">くわしく</a></p>
-          </div>
+        <li class="app-tile" id="app-mojipuri">
+          <img src="mojipuri/images/icon-180.png" alt="" width="64" height="64">
+          <h3><a class="tile-link" href="mojipuri/">もじプリ</a></h3>
+          <p class="app-line"><span>書き順つきの、</span><span>字の練習プリント</span></p>
+          <span class="tile-more" aria-hidden="true">くわしく</span>
+          <a class="tile-store" href="https://apps.apple.com/jp/app/id6832797609?pt=129739594&amp;ct=site-top-mojipuri&amp;mt=8">App Storeで見る</a>
         </li>
-        <li class="app-card" id="app-chikyu">
-          <a class="app-shot" href="marugoto-chikyu/"><img src="images/apps/chikyu-shot.jpg" alt="まるごと地球たんけんの画面。本物の地球の写真の上で、ナイル川をさがすミッション" loading="lazy" width="600" height="1304"></a>
-          <div class="app-body">
-            <div class="app-head">
-              <img src="marugoto-chikyu/images/icon-180.png" alt="" width="44" height="44">
-              <div><h3><a href="marugoto-chikyu/">まるごと地球たんけん</a></h3><p class="app-line">3Dの地球儀で、世界をたんけん</p></div>
-            </div>
-            <p class="app-links"><a class="store-badge" href="https://apps.apple.com/jp/app/id6844042517?pt=129739594&amp;ct=site-top-chikyu&amp;mt=8"><img src="images/appstore-badge-ja.svg" alt="App Storeからダウンロード" height="44"></a><a class="btn" href="marugoto-chikyu/">くわしく</a></p>
-          </div>
+        <li class="app-tile" id="app-chikyu">
+          <img src="marugoto-chikyu/images/icon-180.png" alt="" width="64" height="64">
+          <h3><a class="tile-link" href="marugoto-chikyu/">まるごと地球たんけん</a></h3>
+          <p class="app-line"><span>3Dの地球儀で、</span><span>世界をたんけん</span></p>
+          <span class="tile-more" aria-hidden="true">くわしく</span>
+          <a class="tile-store" href="https://apps.apple.com/jp/app/id6844042517?pt=129739594&amp;ct=site-top-chikyu&amp;mt=8">App Storeで見る</a>
         </li>
-        <li class="app-card" id="app-familywake">
-          <a class="app-shot" href="https://kei333naka.github.io/family-wake-site/"><img src="images/apps/familywake-shot.jpg" alt="Family Wake の画面。家族それぞれが起きたかどうかがひと目でわかる" loading="lazy" width="600" height="1304"></a>
-          <div class="app-body">
-            <div class="app-head">
-              <img src="images/apps/familywake-180.png" alt="" width="44" height="44">
-              <div><h3><a href="https://kei333naka.github.io/family-wake-site/">Family Wake</a></h3><p class="app-line">家族で見守る、朝の目覚まし</p></div>
-            </div>
-            <p class="app-links"><a class="store-badge" href="https://apps.apple.com/jp/app/id6840003418?pt=129739594&amp;ct=site-top-familywake&amp;mt=8"><img src="images/appstore-badge-ja.svg" alt="App Storeからダウンロード" height="44"></a><a class="btn" href="https://kei333naka.github.io/family-wake-site/">くわしく</a></p>
-          </div>
+        <li class="app-tile" id="app-familywake">
+          <img src="images/apps/familywake-180.png" alt="" width="64" height="64">
+          <h3><a class="tile-link" href="https://kei333naka.github.io/family-wake-site/">Family Wake</a></h3>
+          <p class="app-line"><span>家族で見守る、</span><span>朝の目覚まし</span></p>
+          <span class="tile-more" aria-hidden="true">くわしく</span>
+          <a class="tile-store" href="https://apps.apple.com/jp/app/id6840003418?pt=129739594&amp;ct=site-top-familywake&amp;mt=8">App Storeで見る</a>
         </li>
       </ul>
     </div>
