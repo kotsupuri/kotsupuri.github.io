@@ -313,7 +313,10 @@ img.maker-face { object-fit: cover; background: #fff; }
   .hub .legal nav { grid-template-columns: 1fr; }
 }
 @media (max-width: 420px) {
-  .hub-points { display: none; } /* 同じことは下の「約束」にある */
+  /* iPhoneでも3つのチェックを出す。少し小さくして、幅375px以上なら1行に収める */
+  .hub-points { gap: 4px; }
+  .hub-points li { font-size: .68rem; padding: 1px 7px 1px 6px; }
+  .hub-points li::before { margin-right: 3px; }
 }
 
 /* いちばん下 */
