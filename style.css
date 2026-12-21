@@ -222,27 +222,38 @@ details p, details ol { margin: 8px 0 0; }
 .hub-points li { font-size: .82rem; font-weight: 700; color: var(--ink); background: var(--hub-card); border: 1px solid var(--hub-line); border-radius: 999px; padding: 3px 12px 3px 10px; }
 .hub-points li::before { content: "✓"; color: var(--hub-accent); margin-right: 5px; }
 
-/* アプリ：小さなタイル。アイコン・名前・ひとことだけ。タイル全体が各アプリのページへのリンク。
-   アプリが増えても、広い画面は4列、スマホは2列で下に並んでいく */
+/* アプリ：小さなタイル。アイコン・名前・ひとこと（2行）と、App Storeへの小さなリンク。
+   タイルのどこを押しても各アプリのページへ（名前のリンクをタイル全体に広げている）。App Storeのリンクだけは直接ストアへ。
+   アプリが増えても、広い画面は4列、スマホは2列で下に並んでいく。名前はスマホで10文字まで1行に収まる */
 .hub #apps { padding-top: 8px; }
 .apps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.app-tile { scroll-margin-top: 72px; }
-.app-tile > a {
-  height: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px;
-  padding: 22px 14px 16px; background: var(--hub-card); border: 1px solid var(--hub-line); border-radius: 20px;
-  box-shadow: 0 2px 0 var(--hub-line); color: var(--ink); text-decoration: none; transition: transform .15s, box-shadow .15s;
+.app-tile {
+  position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px;
+  padding: 22px 14px 14px; background: var(--hub-card); border: 1px solid var(--hub-line); border-radius: 20px;
+  box-shadow: 0 2px 0 var(--hub-line); scroll-margin-top: 72px; transition: transform .15s, box-shadow .15s;
 }
-.app-tile > a:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--hub-line); }
-.app-tile > a:active { transform: translateY(1px); box-shadow: 0 1px 0 var(--hub-line); }
-.app-tile > a:focus-visible { outline: 3px solid var(--hub-accent); outline-offset: 3px; }
-@media (prefers-reduced-motion: reduce) { .app-tile > a { transition: none; } .app-tile > a:hover, .app-tile > a:active { transform: none; } }
+.app-tile:hover { transform: translateY(-2px); box-shadow: 0 6px 0 var(--hub-line); }
+.app-tile:has(.tile-link:active) { transform: translateY(1px); box-shadow: 0 1px 0 var(--hub-line); }
+.app-tile:has(.tile-link:focus-visible) { outline: 3px solid var(--hub-accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .app-tile { transition: none; } .app-tile:hover, .app-tile:has(.tile-link:active) { transform: none; } }
 .app-tile img { width: 72px; height: 72px; border-radius: 22%; flex: none; margin-bottom: 6px; box-shadow: 0 4px 10px rgba(60, 45, 20, .14); }
-.app-tile h3 { font-size: 1.05rem; line-height: 1.35; margin: 0; }
+.app-tile h3 { font-size: 1.05rem; line-height: 1.35; margin: 0; white-space: nowrap; }
+.tile-link { color: var(--ink); text-decoration: none; }
+.tile-link:focus-visible { outline: none; }
+.tile-link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; } /* タイル全体を押せるように */
 .app-tile p { margin: 0; }
 .app-line { color: var(--hub-muted); font-size: .85rem; line-height: 1.55; }
-.app-line > span { display: inline-block; } /* 「、」のところで折り返す */
+.app-line > span { display: block; white-space: nowrap; } /* ひとことは「、」で必ず2行に */
 .tile-more { margin-top: auto; padding-top: 6px; color: var(--hub-accent); font-weight: 700; font-size: .85rem; }
 .tile-more::after { content: " ›"; }
+.tile-store {
+  position: relative; z-index: 1; /* タイル全体のリンクより上 */
+  display: inline-flex; align-items: center; justify-content: center; min-height: 36px; margin-top: 4px; padding: 4px 14px;
+  border-radius: 999px; border: 1px solid var(--hub-line); background: var(--hub-paper);
+  color: var(--ink); font-size: .78rem; font-weight: 700; text-decoration: none; line-height: 1.3;
+}
+.tile-store:hover { border-color: var(--hub-accent); color: var(--hub-accent); }
+.tile-store:focus-visible { outline: 3px solid var(--hub-accent); outline-offset: 2px; }
 
 /* ボタン */
 .link-row { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -277,6 +288,10 @@ img.maker-face { object-fit: cover; background: #fff; }
 .hub .legal nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; margin-top: 10px; }
 .hub .legal nav a { color: var(--hub-muted); }
 
+/* 少しせまい画面（タブレットなど）：アプリは2列 */
+@media (max-width: 980px) {
+  .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 /* スマホ：上を低くして、アプリは2列のタイル */
 @media (max-width: 760px) {
   .hub .topbar .bar { padding-block: 8px; }
@@ -285,12 +300,14 @@ img.maker-face { object-fit: cover; background: #fff; }
   .hub-points { gap: 6px; }
   .hub-points li { font-size: .72rem; padding: 1px 9px 1px 8px; }
   .hub #apps { padding-block: 4px 40px; }
-  .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .app-tile > a { padding: 18px 10px 14px; gap: 4px; border-radius: 18px; }
+  .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .app-tile { padding: 16px 8px 12px; gap: 4px; border-radius: 18px; }
   .app-tile img { width: 60px; height: 60px; margin-bottom: 4px; }
-  .app-tile h3 { font-size: .98rem; }
-  .app-line { font-size: .78rem; line-height: 1.5; }
+  /* 文字の大きさを画面の幅に合わせて、名前は1行・ひとことは2行に収める（幅360pxでも） */
+  .app-tile h3 { font-size: min(.98rem, calc(5vw - 4.5px)); }
+  .app-line { font-size: min(.8rem, calc(4.1vw - 3.6px)); line-height: 1.5; }
   .tile-more { font-size: .8rem; }
+  .tile-store { font-size: .74rem; padding-inline: 10px; }
   .maker { flex-direction: column; gap: 14px; }
   .maker-face { width: 80px; height: 80px; }
   .hub .legal nav { grid-template-columns: 1fr; }
