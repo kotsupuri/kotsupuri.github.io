@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://kotsupuri.github.io/sitemap.xml
 Sitemap: https://kotsupuri.github.io/mojipuri/sitemap.xml
 Sitemap: https://kotsupuri.github.io/marugoto-chikyu/sitemap.xml
+Sitemap: https://kotsupuri.github.io/marugoto-jintai/sitemap.xml
