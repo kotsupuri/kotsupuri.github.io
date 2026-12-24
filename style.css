@@ -338,3 +338,13 @@ img.maker-face { object-fit: cover; background: #fff; }
   .features, .promises, .price { grid-template-columns: 1fr; }
   .price { padding: 22px; }
 }
+
+/* こつプリ: 印刷できない日は、画面で解ける */
+.away { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: center; }
+.away .section-lead { margin-bottom: 18px; }
+.away .phone { justify-self: center; border-radius: 36px; border-bottom: 10px solid #10223B; }
+.away .phone img { border-radius: 26px; }
+.checks { margin: 0 0 14px; padding-left: 1.3em; }
+.checks li { margin: 6px 0; }
+.checks li::marker { content: "○ "; color: var(--pen); font-weight: 700; }
+@media (max-width: 760px) { .away { grid-template-columns: 1fr; gap: 28px; } }
