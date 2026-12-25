@@ -60,7 +60,7 @@ h1 > span, h2 > span, .price-free > span { display: inline-block; }
 .topbar nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: .95rem; }
 .topbar nav a:hover { text-decoration: underline; }
 .brand, .topbar nav a { white-space: nowrap; }
-@media (max-width: 420px) { .brand { font-size: 1rem; gap: 8px; } .topbar nav { gap: 4px 14px; flex-wrap: nowrap; } .topbar nav a { font-size: .85rem; } .topbar nav .wide-only { display: none; } }
+@media (max-width: 640px) { .brand { font-size: 1rem; gap: 8px; } .topbar nav { gap: 4px 14px; flex-wrap: nowrap; } .topbar nav a { font-size: .85rem; } .topbar nav .wide-only { display: none; } }
 
 /* いちばん上 */
 .hero {
@@ -191,34 +191,11 @@ details p, details ol { margin: 8px 0 0; }
   .price { padding: 22px; }
 }
 
-/* ここから人体たんけんだけ */
-/* いちばん上の右：ロゴと6単元の絵（画面の写真がそろったら、もじプリと同じ .phone に差しかえてよい） */
-.hero-art { align-self: center; background: var(--paper); border-radius: 28px; padding: 24px 22px 18px; box-shadow: 0 20px 60px rgba(10, 60, 64, .35); }
-.hero-art .logo { display: block; width: 100%; height: auto; }
-.hero-art .unit-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; margin-top: 6px; }
-.hero-art .unit-row img { width: 100%; height: auto; display: block; }
-/* App Store に出るまでの「もうすぐ公開」 */
-.soon { display: inline-flex; align-items: center; gap: 10px; margin: 14px 0; padding: 12px 22px; border-radius: 999px; background: #fff; color: var(--sky-deep); font-family: var(--round); font-weight: 700; font-size: 1.05rem; }
-.soon::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #FAC71A; }
-.cta .soon { margin: 4px 0 0; }
-/* 遊び方は4つ（絵なし、番号とことばで） */
-.flow.flow-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.flow.flow-4 li { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
-/* 6つの単元 */
-.units { list-style: none; margin: 0 0 32px; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
-.units li { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 12px 10px 14px; text-align: center; font-family: var(--round); font-weight: 700; font-size: .95rem; line-height: 1.4; }
-.units img { display: block; width: 100%; max-width: 120px; margin: 0 auto 6px; aspect-ratio: 1; object-fit: contain; }
-.units .free { display: inline-block; margin-top: 6px; font-size: .72rem; color: #fff; background: var(--done); border-radius: 999px; padding: 1px 10px; }
-.school-note { color: var(--muted); font-size: .92rem; margin: 24px 0 0; }
+/* ここからけんだマスターだけ */
+/* いちばん上の右：画面のとなりに、けんだまん */
+.hero-phone { align-items: flex-end; }
+.hero-phone .mascot { flex: none; width: 132px; height: auto; margin: 0 -26px 28px 0; position: relative; z-index: 1; }
 /* よくある質問 */
 .faq details { background: transparent; }
-@media (max-width: 860px) {
-  .flow.flow-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; }
-  .units { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-@media (max-width: 760px) {
-  .hero-art { width: min(420px, 100%); margin: 0 auto 32px; }
-}
-@media (max-width: 480px) {
-  .flow.flow-4 { grid-template-columns: 1fr; }
-}
+@media (max-width: 1000px) { .hero-phone .mascot { width: 104px; } }
+@media (max-width: 760px) { .hero-phone .mascot { width: 100px; margin-bottom: 20px; } .hero-phone .phone { width: min(230px, 64%); } }
